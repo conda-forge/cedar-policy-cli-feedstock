@@ -1,5 +1,5 @@
 context:
-  version: "4.15.0"
+  version: "4.16.0"
 
 package:
   name: cedar-policy-cli
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/cedar-policy/cedar/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 5d93eb53e57662e183842dca08b26730d6937754c65c8fea3b1a68158e554939
+  sha256: 0b123559fdecc51bd6ff8c33e876e7c35d23557f5461ed97b6b1d277292ae86e
 
 build:
   number: 0
